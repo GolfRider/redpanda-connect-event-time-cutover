@@ -1,5 +1,7 @@
 # event_time_cutover
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25734918.svg)](https://doi.org/10.5281/zenodo.25734918)
+
 A Redpanda Connect processor that moves a running consumer from an old topic to
 a new one carrying the same events, with nothing lost and nothing read twice.
 No offset resets, no coordination between instances, no shared state.
